@@ -1,0 +1,5 @@
+{
+  "name": "Atlas of Journeys",
+  "description": "A premium digital atlas of curated global road journeys and personal travel monographs.",
+  "requestFramePermissions": ["geolocation"]
+}
